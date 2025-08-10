@@ -31,6 +31,7 @@ class StoreTaskRequest extends FormRequest
             'status.required' => 'Поле status обязательно для заполнения',
             'status.integer' => 'Поле status обязательно должно быть цифрой',
             'status.min:1' => 'Поле status обязательно должно быть больше нуля',
+            'status.decimal' => 'Поля status должно содержать 0 знаков после запятой',
             'title.required' => 'Поле title обязательно для заполнения',
             'title.string' => 'Поле title обязательно должно быть строкой',
             'description.required' => 'Поле text обязательно для заполнения',

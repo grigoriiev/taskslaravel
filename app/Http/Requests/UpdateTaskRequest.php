@@ -28,7 +28,8 @@ class UpdateTaskRequest extends FormRequest
     {
         return [
             'status.required' => 'Поле status обязательно для заполнения',
-            'status.integer' => 'Поле status обязательно должно быть цифрой',
+            'status.integer' => 'Поля status должен обязательно быть целым числом',
+            'status.decimal' => 'Поля status должно содержать 0 знаков после запятой',
             'status.min:1' => 'Поле status обязательно должно быть больше нуля',
             'title.required' => 'Поле title обязательно для заполнения',
             'title.string' => 'Поле title обязательно должно быть строкой',
